@@ -1,8 +1,8 @@
 # RFC: Modernisation of Belgian ON0 Amateur Radio Station Authorisations
 
 **Status:** Draft for discussion — not an adopted UBA position or BIPT rule  
-**Version:** 0.2  
-**Date:** 21 October 2026  
+**Version:** 0.3  
+**Date:** 21 December 2026  
 **Scope:** Belgian unattended amateur radio stations (ON0), including repeaters, beacons and other authorised automatic stations  
 **Intended audience:** UBA, other recognised amateur-radio associations and qualifying clubs, BIPT/IBPT, and the competent federal authorities  
 **Language:** English working draft; legal wording should be prepared and checked in Dutch and French before formal submission
@@ -21,8 +21,9 @@ This RFC proposes:
    - **C — Voluntary termination or reduction:** surrender of a station or frequency. Surrendering an entire ON0 authorisation, or one of several separately billed stations, is **already free today** and already yields a pro-rata credit of the unexpired annual fee. The proposal is to extend the same treatment to deleting a single TX frequency while the station stays in operation, which is still billable today.
 2. **A better power model:** use the power delivered to the antenna and **ERP/EIRP**, including the RF path losses and antenna gain, as principal coordination parameters instead of relying solely on a transmitter-output figure.
 3. **Two distinct datasets:** the **authorised operational envelope** and the **actual installation**. Hardware changes that remain within the envelope should normally require only notification.
-4. **A lean licence and an open technical register:** the licence should hold only the information the regulator needs. All other technical and operational data lives in the `on0.be` registry, an open-source initiative supported by all associations, which anyone can fork, copy, install and extend. BIPT keeps final regulatory authority.
+4. **A lean licence and an open technical register:** the licence should hold only the information the regulator needs. All other technical and operational data lives in the `on0.be` registry, which all associations support and which will be released as open source in the future. BIPT keeps final regulatory authority.
 5. **A targeted legal change:** clarify the fee provisions and the legal treatment of corrections, RX-only changes, partial surrender and power limits.
+6. **Workable invoicing:** a payment term proportionate to volunteer-run licence holders, at least one reminder before any sanction, and invoices routed electronically to the invoicing contact recorded in the register.
 
 The objective is to improve **spectrum management, interference coordination, technical accuracy and administrative efficiency**, not to reduce regulatory oversight where it is genuinely needed.
 
@@ -47,7 +48,9 @@ Surrendering a whole station is already free and yields a pro-rata credit of the
 
 A related issue is that the licence itself carries detailed installation data (antenna model, losses, contacts) that the regulator does not need in order to grant or enforce the authorisation. Every change to such data then risks becoming a licence event.
 
-A second issue is that the output of an individual transmitter is not necessarily the RF power presented to the antenna. Repeaters routinely use cavities, duplexers, multicouplers, filters, combiners and long feeder runs. A power field that ignores these losses can misrepresent the actual transmitted signal used in coverage and interference planning.
+A further issue lies in invoicing. The payment term on BIPT invoices for licence fees is far too short for clubs and associations, no reminder is sent before the term expires, and invoices do not always reach the entity that has to pay them. The absence of reminders is, as far as we understand, consistent with the current legislation, which does not oblige BIPT to send one. The result is that an authorisation can be put at risk by a single misrouted invoice.
+
+A second technical issue is that the output of an individual transmitter is not necessarily the RF power presented to the antenna. Repeaters routinely use cavities, duplexers, multicouplers, filters, combiners and long feeder runs. A power field that ignores these losses can misrepresent the actual transmitted signal used in coverage and interference planning.
 
 ## 3. Goals and non-goals
 
@@ -56,10 +59,11 @@ A second issue is that the output of an individual transmitter is not necessaril
 - Charge application fees where a **substantive regulatory assessment** is necessary.
 - Make clerical corrections and routine non-substantive updates **free and straightforward**.
 - Extend the existing free surrender of stations to the **surrender of individual TX frequencies**, so that releasing a frequency while keeping the station in operation no longer carries a modification charge.
-- Keep the licence lean: it should hold **only the information the regulator needs**. All other data belongs in the open-source `on0.be` registry, which all associations support.
+- Keep the licence lean: it should hold **only the information the regulator needs**. All other data belongs in the `on0.be` registry, which all associations support.
 - Improve the accuracy of RF calculations using real installed-system parameters.
 - Preserve BIPT's authority to review potential interference, safety, compliance and spectrum-use issues.
 - Make the same procedures available to every eligible amateur-radio association or club, not only one organisation.
+- Give licence holders a **realistic payment term and at least one reminder** before any suspension or termination for non-payment, and route invoices electronically to the invoicing contact recorded in the register.
 
 ### Already in place today (stated for completeness, not proposed)
 
@@ -248,7 +252,7 @@ The licence and register should distinguish two linked records:
 
 **Rule:** updating inventory data inside an unchanged authorised envelope should not by itself trigger a fee or require reissuance of a licence PDF. Where a reported change crosses a binding limit, it must be treated as Category A and approved before operation.
 
-**Where each record lives:** record A is the licence itself. It should contain nothing beyond what the regulator needs to grant and enforce the authorisation. Record B lives in the `on0.be` registry. The registry is an open-source initiative: anyone can fork, copy, install and extend it. All associations support this division of responsibilities. The licence then stops being the place where antenna models, feeder losses and contact details are maintained.
+**Where each record lives:** record A is the licence itself. It should contain nothing beyond what the regulator needs to grant and enforce the authorisation. Record B lives in the `on0.be` registry. All associations support this division of responsibilities. The registry will be released as open source in the future, so that it can be inspected, installed and extended by others. The licence then stops being the place where antenna models, feeder losses and contact details are maintained.
 
 ## 7. RX frequencies: coordination rather than new TX rights
 
@@ -294,6 +298,7 @@ The example is **illustrative only**; it does not establish that this licence co
 - **Article 35**, as amended, provides for an application fee and for a modification fee equal to half the application fee. This modification fee is what is currently charged when a TX frequency is deleted from a licence that stays in operation. An express general exception for the proposed Category B and partial Category C actions should be considered.
 - **Article 43**, as amended in 2013 and 2018, provides for a credit note when a station is decommissioned, covering the remaining days, with a minimum charge of 30 days. This is current practice for full surrender of a station: the surrender is free and the unexpired annual fee is credited. Its application to *partial* deletion of a frequency from a multi-frequency licence needs clarification. There is no basis to assume a per-frequency refund where no separate annual per-frequency right was paid.
 - **Article 44** provides annual indexation of amounts. BIPT publishes the resulting tariffs, but an exemption overriding a mandatory Royal Decree fee will normally require a change in the relevant regulation rather than a unilateral tariff decision.
+- The **provisions on payment terms and non-payment** of annual rights (to be identified precisely by legal review, in the Royal Decree and in BIPT's invoicing conditions) set the current short term and do not require a reminder. Where the proposed term and reminder cannot be introduced as administrative practice, they belong in the same amendment.
 - The **BIPT decision of 24 May 2019** governs amateur frequency bands, powers and transmission modes. Any new ON0 power model must remain compatible with those requirements or the relevant decision must be amended as part of the reform.
 
 **Regulatory route proposed:**
@@ -313,6 +318,8 @@ The example is **illustrative only**; it does not establish that this licence co
 > Een wijziging is wezenlijk wanneer zij nieuwe zendrechten verleent of een nieuwe technische beoordeling vereist wegens een materiële wijziging van de storings-, dekkings- of veiligheidsvoorwaarden. Het Instituut kan hiervoor objectieve beoordelingscriteria vaststellen.
 >
 > Bij een gehele of gedeeltelijke beëindiging worden reeds betaalde jaarlijkse rechten gecrediteerd voor zover zij betrekking hebben op een daadwerkelijk beëindigde, afzonderlijk aangerekende vergunning, station of gebruiksrecht, overeenkomstig de toepasselijke terugbetalingsregeling.
+>
+> De jaarlijkse rechten voor onbemande radioamateurstations zijn betaalbaar binnen een termijn van ten minste zestig dagen na verzending van de factuur. Het Instituut stuurt de factuur langs elektronische weg naar de in het register opgegeven facturatiecontactpersoon en zendt ten minste één herinnering vooraleer het de vergunning wegens niet-betaling schorst of intrekt.
 
 ### Working technical wording
 
@@ -322,11 +329,11 @@ The example is **illustrative only**; it does not establish that this licence co
 >
 > Wijzigingen die binnen alle vergunde grenswaarden blijven en de storings- of veiligheidsvoorwaarden niet wezenlijk wijzigen, kunnen via kosteloze technische kennisgeving worden verwerkt.
 
-These are **discussion clauses**, not instructions to disregard the existing definition of output power or a currently binding licence limit. In the first Dutch clause, the free *gehele* (full) surrender restates current practice; the new element is the free *gedeeltelijke* (partial) surrender. The third clause restates the existing Article 43 credit rule rather than creating a new one.
+These are **discussion clauses**, not instructions to disregard the existing definition of output power or a currently binding licence limit. In the first Dutch clause, the free *gehele* (full) surrender restates current practice; the new element is the free *gedeeltelijke* (partial) surrender. The third clause restates the existing Article 43 credit rule rather than creating a new one. The fourth clause is new: it introduces a minimum payment term, electronic dispatch to the registered invoicing contact and a mandatory reminder, none of which exist today.
 
 ## 11. Proposed digital workflow (`on0.be`)
 
-The `on0.be` registry is an open-source initiative. Anyone can fork, copy, install and extend it. All associations support using it as the single home for the information that does not belong in the licence. The licence itself is reduced to what the regulator needs; everything else is maintained in the registry.
+All associations support using the `on0.be` registry as the single home for the information that does not belong in the licence. The registry will be released as open source in the future. The licence itself is reduced to what the regulator needs; everything else is maintained in the registry.
 
 A public read-only register can coexist with a restricted workflow for authorised station managers, associations and BIPT.
 
@@ -340,18 +347,38 @@ A public read-only register can coexist with a restricted workflow for authorise
 
 A future system could calculate antenna input power and ERP/EIRP automatically, but its calculations must show assumptions and measurements; they must not substitute for required technical evaluation.
 
-## 12. Benefits and rationale
+## 12. Invoicing, payment terms and reminders
+
+Annual fees for ON0 stations are invoiced by BIPT. Current practice raises three problems that are independent of the fee amounts themselves.
+
+**The payment term is far too short.** Most ON0 licences are held by clubs or associations. They pay through a treasurer, often after board approval, and the invoice usually has to travel from the registered contact to the paying entity first. A term suited to a professional operator with a finance department does not fit a volunteer-run station.
+
+**No reminders are sent.** BIPT does not send a reminder before the payment term expires or before further steps are taken. As far as we understand, this is in line with the current legislation, which does not oblige BIPT to send one. The consequence is that a single missed or misrouted invoice can put an authorisation at risk without any warning to the licence holder. Nothing in the legislation prevents BIPT from sending a reminder as an administrative courtesy; the proposal is to make it a rule.
+
+**Invoice routing lags behind the register.** A case from November 2026 illustrates the problem. The invoice for a club ON0 station was received *before* the system notification announcing that the invoicing entity would change to the association. Because no correct e-mail recipient was known, the recipient printed the invoice and forwarded it by post, since waiting for the system notification would have consumed most of the payment term. We also understand that BIPT intends to make postal dispatch of invoices the standard procedure from 2027. That adds transit time at both ends and shortens the effective term further.
+
+**Proposals:**
+
+- Set a payment term for amateur station licence fees that is proportionate to volunteer-run licence holders. A term of at least 60 days is suggested as a starting point for discussion.
+- Send at least one reminder, by e-mail and in the online portal, before the term expires and again before any suspension or termination step.
+- Suspend or terminate an authorisation for non-payment only after a reminder and a reasonable grace period, and record the reminder in the file.
+- Send invoices to the invoicing contact recorded in the register, and make a change of invoicing entity effective before the next invoice is generated, not after it.
+- Keep electronic invoicing (e-mail or portal, with Peppol as an option for associations that use it) as the default for amateur licences. Postal dispatch should remain a fallback, not the standard procedure.
+- Where the current payment term or the absence of reminders follows from the Royal Decree or a BIPT decision, include the change in the same narrow amendment proposed elsewhere in this RFC.
+
+## 13. Benefits and rationale
 
 - **More accurate frequency planning:** reflects actual radiated power and antenna configuration.
 - **Fewer unnecessary regulatory transactions:** BIPT can focus on changes that matter.
 - **Better data quality:** operators have an incentive to report equipment and maintenance updates promptly.
 - **More efficient spectrum usage:** voluntary release of unused frequencies is not financially penalised, as full station surrender already is not.
-- **A lean licence:** the authorisation holds only what the regulator needs. Everything else is maintained in the open-source `on0.be` registry, where it can be kept accurate without touching the licence.
+- **A lean licence:** the authorisation holds only what the regulator needs. Everything else is maintained in the `on0.be` registry, where it can be kept accurate without touching the licence.
 - **Proportionate charges:** substantive work remains chargeable; simple maintenance and corrections do not.
 - **Consistent treatment:** shared categories can apply across associations and qualifying clubs.
 - **Greater transparency:** explicit distinction between approved ceilings and the equipment currently installed.
+- **Fewer authorisations lost by accident:** a realistic payment term, a reminder and correct invoice routing prevent a station from being lost over a misrouted invoice.
 
-## 13. Open questions for BIPT and legal review
+## 14. Open questions for BIPT and legal review
 
 1. On ON0 permits, does **'zenderuitgangsvermogen'** presently mean transmitter-hardware output or the legally defined output of the complete transmitting installation? What physical reference point is intended?
 2. Which changes already qualify as non-chargeable **corrections** rather than Article 35 modification requests?
@@ -365,13 +392,17 @@ A future system could calculate antenna input power and ERP/EIRP automatically, 
 10. What minimum measurement evidence should support declared filter/combiner/feeder losses and antenna gain, especially for shared-antenna multi-transmitter installations?
 11. Which approval and database functions can be delegated to association-led coordination, and which must remain with BIPT?
 12. Are other decisions or rules beyond the Royal Decree and the 2019 BIPT decision affected by the proposed change in power terminology?
+13. Which text sets the current payment term for annual rights, and what are the legal consequences of late payment? Can BIPT lengthen the term and introduce reminders as administrative practice, or does this require an amendment?
+14. Can the invoicing contact be taken from the register so that a change of invoicing entity is effective before the next invoice is generated?
 
-## 14. Proposed next steps
+## 15. Proposed next steps
 
 - [ ] Obtain input from UBA technical and legal colleagues.
 - [ ] Compare actual BIPT invoices and correction requests with the A/B/C matrix, including at least one invoiced partial frequency deletion and one credited full surrender.
 - [ ] Agree with BIPT and the associations the minimal field set the licence must contain; move all other fields to the `on0.be` registry schema.
 - [ ] Request BIPT's written interpretation of Article 35, Article 43 and the power reference point on ON0 permits.
+- [ ] Collect recent ON0 invoices from associations and clubs to document the actual payment term, dispatch channel and any reminders received.
+- [ ] Ask BIPT to confirm or deny the planned switch to postal invoicing in 2027 and to consider electronic dispatch to the registered invoicing contact instead.
 - [ ] Seek feedback from VRA, UFRC and other relevant applicants/associations.
 - [ ] Agree technical criteria for non-substantive antenna and power changes.
 - [ ] Draft Dutch/French regulatory text with legal review.
@@ -379,7 +410,7 @@ A future system could calculate antenna input power and ERP/EIRP automatically, 
 - [ ] Pilot the classification workflow with real cases, including surrender and combiner-loss examples.
 - [ ] If necessary, submit a narrowly scoped Royal Decree amendment proposal through the competent federal channel.
 
-## 15. References
+## 16. References
 
 Primary/regulatory material and published guidance:
 
@@ -394,9 +425,10 @@ Primary/regulatory material and published guidance:
 
 **Verification note:** The OpenJustice pages above reproduce Belgian Official Journal documents; they are not a consolidated official legal opinion. Prior to formal submission, validate the current consolidated text and subsequent amendments against the Belgian Official Journal/eJustice and with the competent authorities.
 
-## 16. Revision history
+## 17. Revision history
 
-- **0.2 (21 October 2026):** Full station surrender, removal of a separately billed station and the pro-rata credit rule are now stated as current practice rather than proposals. Deletion of a single TX frequency while the station stays in operation remains the open Category C goal. Added the principle that the licence holds only regulator-relevant data and that everything else lives in the open-source `on0.be` registry, supported by all associations.
+- **0.3 (21 December 2026):** The `on0.be` registry is now described as to be open-sourced in the future rather than as already open source. Added section 12 on invoicing: the payment term is too short for volunteer-run licence holders, no reminders are sent (consistent with current legislation), and invoices can reach the wrong recipient when the invoicing entity changes. Proposes a minimum payment term, a mandatory reminder before any sanction and electronic dispatch to the registered invoicing contact. Added matching goal, legal note, Dutch clause, open questions and next steps.
+- **0.2 (21 October 2026):** Full station surrender, removal of a separately billed station and the pro-rata credit rule are now stated as current practice rather than proposals. Deletion of a single TX frequency while the station stays in operation remains the open Category C goal. Added the principle that the licence holds only regulator-relevant data and that everything else lives in the `on0.be` registry, supported by all associations.
 - **0.1 (21 October 2026):** Initial draft.
 
 ---
